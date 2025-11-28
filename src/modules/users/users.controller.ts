@@ -13,7 +13,7 @@ export class UsersController {
 
   // GET /users/:id
   getUserById = async (req: Request, res: Response) => {
-    const { id } = req.params; 
+    const { id } = req.params;      
 
     if (!id) {
       return res.status(400).json({ error: 'User id is required' });
